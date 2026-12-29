@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="scripts.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integradora/Log In</title>
+</head>
+<body>
+    <link rel="stylesheet" href="escripts.js"> 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <button type="button" class="btn" data-bs-toggle="collapse" data-bs-target="#navegador">
+        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+        </svg>
+    </button>
+    <div id="navegador" class="collapse bg-light">
+        <ul nav="flex-column">
+            <li class="nav-item">
+                <a class="nav-link text-info" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-info" href="menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link disabled" href="login.html">Empleados</a>
+            </li>
+        </ul>
+    </div>
+    <form action="admin.html">
+        <h1 class="text-center">Administración</h1>
+        <p class="display-6 text-center"><small>Ingresa tu correo y contraseña para visualizar ordenes del día</small></p>
+        <div class="row">
+            <div class="col">
+                <h5>Correo Electrónico:</h5>
+                <input type="email" class="form-control">
+            </div>
+        <div class="col">
+                <h5>Contraseña:</h5>
+                <input type="password" class="form-control">
+        </div>
+        </div>
+        <button type="submit" class="btn btn-primary mx-auto d-block">Ingresar</button>
+    </form>
+
+</body>
+</html>

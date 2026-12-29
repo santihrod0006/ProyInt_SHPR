@@ -10,9 +10,28 @@
 <body>
     <link rel="stylesheet" href="escripts.js"> 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <button type="button" class="btn" data-bs-toggle="collapse" data-bs-target="#navegador">
+        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+            <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+        </svg>
+    </button>
+    <div id="navegador" class="collapse bg-light">
+        <ul nav="flex-column">
+            <li class="nav-item">
+                <a class="nav-link disabled" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-info" href="menu.html">Menu</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-info" href="login.html">Empleados</a>
+            </li>
+        </ul>
+    </div>
     <div class="container-fluid">
         <img src="Imagenes/RiccaPìzza-Logo.png" class="mx-auto d-block" alt="LOGO" height=400px>
         <p class="h1 text-center">¡La Única Buenísima!</p>
+        <a href="menu.html" class="btn btn-success btn-lg mx-auto d-block">Ordena Ya</a>
     </div>
     <div class="container-fluid p-5 my-3 bg-light border">
         <p class="h2 text-center">¿Quiénes somos?</p>
@@ -29,7 +48,7 @@
             </tbody>
         </table>
     </div>
-    <div class="container-fluid p-5 my-3">
+    <div name="visitanos" class="container-fluid p-5 my-3">
         <p class="h2 text-center">Visitanos</p>
         <table>
             <tbody>
